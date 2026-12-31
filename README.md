@@ -1,4 +1,3 @@
-<img width="1010" height="626" alt="image" src="https://github.com/user-attachments/assets/0581c585-39d9-46be-aa88-fd4470c0cf66" /># AhmedLab-Vol2
 <img width="517" height="423" alt="image" src="https://github.com/user-attachments/assets/4f29080a-e791-4da6-9085-dcd74dd86980" />
 
 AhmedLab – Volume 1
