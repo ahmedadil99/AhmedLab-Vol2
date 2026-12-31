@@ -1,4 +1,4 @@
-# AhmedLab-Vol2
+<img width="1010" height="626" alt="image" src="https://github.com/user-attachments/assets/0581c585-39d9-46be-aa88-fd4470c0cf66" /># AhmedLab-Vol2
 <img width="517" height="423" alt="image" src="https://github.com/user-attachments/assets/4f29080a-e791-4da6-9085-dcd74dd86980" />
 
 AhmedLab – Volume 1
@@ -26,7 +26,10 @@ A short introduction covering:
                                   **Tasks Accomplished:**
 
 01. Active Directory
-- Installed and configured Windows Server 2025.
+
+<img width="1010" height="626" alt="image" src="https://github.com/user-attachments/assets/97fe7100-d45c-4543-b082-84f6863c2c87" />
+
+- Installed and configured Windows Server 2025.                
 - Created the corp.ahmedlab.test domain.
 - Created users, security groups and OUs.
 - Tested domain joining and authentication.
@@ -44,11 +47,17 @@ A short introduction covering:
 - Configured and tested network connectivity and routing.
 
 04. OPNsense Firewall - Operational
+
+<img width="669" height="713" alt="image" src="https://github.com/user-attachments/assets/4d49625c-38e2-410c-81c7-9ac422363360" />
+
 - Deployed OPNsense.
 - Established the firewall environment.
 - Prepared for network segmentation and traffic-control exercises.
 
 05. Wazuh Security Monitoring
+
+<img width="925" height="513" alt="image" src="https://github.com/user-attachments/assets/e6d29906-00e7-495d-8909-5867837b978a" />
+
 - Deployed Wazuh 5.0 on Ubuntu 26.04.
 - Installed Manager, Indexer and Dashboard.
 - Successfully accessed the dashboard.
