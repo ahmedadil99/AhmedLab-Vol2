@@ -1,15 +1,56 @@
 # AhmedLab-Vol2
 <img width="517" height="423" alt="image" src="https://github.com/user-attachments/assets/4f29080a-e791-4da6-9085-dcd74dd86980" />
 
-AhmedLab is my hands-on home lab for learning infrastructure and cyber security
-Current focus: Documenting domain, networking, and firewall fundamentals before expanding towards Wazuh. 
-The above Network diagrams shows the Windows domain joined VM's conected to Host network, and one of the VM which is now set behind the firewall
+AhmedLab – Volume 1
+Windows Server Infrastructure & Security Home Lab
+**1. Project overview**
+Objective: Build a practical Windows infrastructure and cybersecurity lab using VMware Workstation.
 
+A short introduction covering:
+- Windows Server 2025 environment.
+- Active Directory and domain management.
+- DHCP and network routing.
+- Group Policy and access management.
+- OPNsense firewall.
+- Wazuh security monitoring.
 
 
                                 VM / device	Role and purpose
-AhmedLab-DC	Windows Server 2025 — domain controller for corp.ahmedlab.test, providing Active Directory and DNS.
-AhmedLab-APP01	Windows Server 2025 — application/utility server, running DHCP and ManageEngine ADManager Plus.
-WS002	Windows 11 — client workstation used to test network connectivity and, later, security monitoring.
-OPNsense	Firewall VM — provides the lab's firewall and routing practice between its WAN and LAN networks.
-Ubuntu / Wazuh	Planned — SIEM server for collecting and investigating security events from monitored machines.
+> AhmedLab-DC	Windows Server 2025 — domain controller for corp.ahmedlab.test, providing Active Directory and DNS.
+> AhmedLab-APP01	Windows Server 2025 — application/utility server, running DHCP and ManageEngine ADManager Plus.
+> WS002	Windows 11 — client workstation used to test network connectivity and, later, security monitoring.
+> OPNsense	Firewall VM — provides the lab's firewall and routing practice between its WAN and LAN networks.
+> Ubuntu / Wazuh	Planned — SIEM server for collecting and investigating security events from monitored machines.
+
+
+                                  **Tasks Accomplished:**
+
+01. Active Directory
+- Installed and configured Windows Server 2025.
+- Created the corp.ahmedlab.test domain.
+- Created users, security groups and OUs.
+- Tested domain joining and authentication.
+ 
+02. Group Policy & Access
+- Created and tested GPOs.
+- Configured local administrator access through AD groups.
+- Tested UAC elevation.
+- Configured departmental NTFS permissions.
+
+03. DHCP & Networking
+- Configured DHCP on APP01.
+- Created a scope for VMnet10.
+- Tested address allocation.
+- Configured and tested network connectivity and routing.
+
+04. OPNsense Firewall - Operational
+- Deployed OPNsense.
+- Established the firewall environment.
+- Prepared for network segmentation and traffic-control exercises.
+
+05. Wazuh Security Monitoring
+- Deployed Wazuh 5.0 on Ubuntu 26.04.
+- Installed Manager, Indexer and Dashboard.
+- Successfully accessed the dashboard.
+- Windows agent integration pending.
+- 
