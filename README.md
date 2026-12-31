@@ -53,4 +53,4 @@ A short introduction covering:
 - Installed Manager, Indexer and Dashboard.
 - Successfully accessed the dashboard.
 - Windows agent integration pending.
-- 
+  
